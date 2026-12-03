@@ -68,7 +68,7 @@
 
         var img = document.createElement("img");
 
-        img.src = "https://cdn.jsdelivr.net/gh/ceohedon99-byte/img/livechat_maskot.webp";
+        img.src = "https://cdn.jsdelivr.net/gh/ceohedon99-byte/rtphedon99/maskoticon.gif";
         img.alt = "Live Chat 24 Jam";
         img.decoding = "async";
         img.draggable = false;
