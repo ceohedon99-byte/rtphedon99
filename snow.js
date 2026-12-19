@@ -6,13 +6,13 @@
         if (document.getElementById("hedon-snow-effect")) return;
 
         const CONFIG = {
-            mobileParticles: 40,
+            mobileParticles: 70,
             desktopParticles: 90,
-            minSize: 1,
-            maxSize: 3.5,
+            minSize: 2,
+            maxSize: 5.5,
             speed: 0.8,
             wind: 0.3,
-            opacity: 0.8,
+            opacity: 1,
             zIndex: 9999,
             fps: 30
         };
